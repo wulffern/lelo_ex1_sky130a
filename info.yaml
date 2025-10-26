@@ -13,7 +13,7 @@ url: wulffern.github.io
 doc:
   # Make docs
   libraries:
-     LELO_EX1_SKY130:
+     LELO_EX1_SKY130A:
        - LELO_EX1
   #       - <cell>
   #       - <cell>
